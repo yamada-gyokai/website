@@ -136,10 +136,10 @@ color: #1f2937;
 
 ---
 
-## Google Analytics チェック（必須）
+## Google Analytics / Microsoft Clarity チェック（必須）
 
 HTMLファイルを新規作成・複製・追加・移動・大幅修正した場合は、
-**必ず Google Analytics タグの有無を確認すること。**
+**必ず Google Analytics タグと Microsoft Clarity タグ（プロジェクトID `zqmp6jvdqn`）の有無をあわせて確認すること。**
 
 ### 確認対象
 
