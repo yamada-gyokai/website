@@ -117,6 +117,26 @@
     ::-webkit-scrollbar-track { background: #f0f4f8; }
     ::-webkit-scrollbar-thumb { background: #93c5fd; border-radius: 3px; }
   </style>
+
+  <style>
+    .lp-hero {
+      background-image:
+        linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.96) 50%, rgba(255,255,255,0.78) 68%, rgba(255,255,255,0.30) 85%, rgba(255,255,255,0.08) 100%),
+        url('assets/new-service-hero.jpg');
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+    }
+    @media (max-width: 767px) {
+      .lp-hero {
+        background-image:
+          linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.35) 26%, rgba(255,255,255,0.94) 50%, rgba(255,255,255,1) 66%),
+          url('assets/new-service-hero.jpg');
+        background-size: auto 52%;
+        background-position: 72% top;
+      }
+    }
+  </style>
 </head>
 
 <body class="antialiased">
@@ -165,7 +185,7 @@
 <!-- ─────────────────────────────────────────────
      HERO / 導入（なぜやるのかを最初に）
 ───────────────────────────────────────────── -->
-<section class="pt-36 pb-20 bg-white px-6">
+<section class="lp-hero pt-36 pb-20 px-6">
   <div class="max-w-3xl mx-auto">
     <div class="reveal">
       <p class="label">新しいサービスの募集</p>
