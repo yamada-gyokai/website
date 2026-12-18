@@ -139,7 +139,9 @@ color: #1f2937;
 ## Google Analytics / Microsoft Clarity チェック（必須）
 
 HTMLファイルを新規作成・複製・追加・移動・大幅修正した場合は、
-**必ず Google Analytics タグと Microsoft Clarity タグ（プロジェクトID `zqmp6jvdqn`）の有無をあわせて確認すること。**
+**必ず Google Analytics タグと Microsoft Clarity タグ（プロジェクトID `zegun296rh`）の有無をあわせて確認すること。**
+
+Clarityプロジェクト「株式会社 業務の改善」（`zegun296rh`）は Google OAuth（yamada@gyokai.jp）でサインインして確認する。旧プロジェクト `zqmp6jvdqn`（Microsoftアカウント側、2026-12-18差し替え前）はロールバック用に残してある。戻す場合は全ページのプロジェクトIDを `zqmp6jvdqn` に差し替える（このPRのrevertでも可）。
 
 ### 確認対象
 
