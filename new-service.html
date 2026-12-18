@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://gyokai.jp/new-service.html">
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="株式会社 業務の改善">
+  <meta property="og:title" content="新しいサービスを一緒に考えてくれる方を募集しています | 株式会社 業務の改善">
+  <meta property="og:description" content="ITや経営で困っている中小企業の経営者・個人事業主の方へ。新しいサービスの設計から一緒に考える、まず3名の方を募集しています。ここまでのやり取りでお金は発生しません。">
+  <meta property="og:url" content="https://gyokai.jp/new-service.html">
+  <meta property="og:image" content="https://gyokai.jp/assets/ogp-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gyokai.jp/assets/ogp-image.png">
+
+  <title>新しいサービスを一緒に考えてくれる方を募集しています | 株式会社 業務の改善</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDNR671320"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FDNR671320');
+  </script>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zegun296rh");
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+            serif: ['"Noto Serif JP"', 'serif'],
+          },
+          colors: {
+            ink: { DEFAULT: '#2d3a50', light: '#4a5a72', muted: '#6b7a90' },
+            ocean: {
+              50:  '#f0f6ff',
+              100: '#deeaff',
+              200: '#b8d0ff',
+              300: '#85afff',
+              500: '#3a6fd8',
+              600: '#2952b8',
+              700: '#1e3e96',
+              800: '#152f78',
+              900: '#0e2058',
+            },
+          },
+        },
+      },
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Noto Sans JP', sans-serif; color: #2d3a50; line-height: 1.85; background: #fff; }
+    h1, h2, h3, .serif { font-family: 'Noto Serif JP', serif; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.12s; }
+    .reveal-delay-2 { transition-delay: 0.24s; }
+    .reveal-delay-3 { transition-delay: 0.36s; }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: #2952b8;
+      margin-bottom: 16px;
+    }
+    .label::before {
+      content: '';
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: #3a6fd8;
+    }
+
+    .service-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(41, 82, 184, 0.12);
+    }
+    a.service-card {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #f0f4f8; }
+    ::-webkit-scrollbar-thumb { background: #93c5fd; border-radius: 3px; }
+  </style>
+
+  <style>
+    .lp-hero {
+      background-image:
+        linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.98) 52%, rgba(255,255,255,0.88) 68%, rgba(255,255,255,0.40) 86%, rgba(255,255,255,0.10) 100%),
+        url('assets/new-service-hero.jpg');
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+    }
+    @media (max-width: 767px) {
+      .lp-hero {
+        background-image:
+          linear-gradient(180deg, rgba(255,255,255,0.45) 0%, rgba(255,255,255,0.78) 28%, rgba(255,255,255,0.97) 50%, rgba(255,255,255,1) 64%),
+          url('assets/new-service-hero.jpg');
+        background-size: auto 44%;
+        background-position: 72% top;
+      }
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+
+<!-- ─────────────────────────────────────────────
+     HEADER
+───────────────────────────────────────────── -->
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-shadow duration-300">
+  <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="group">
+      <img src="assets/GyokaiLogoYoko.svg" alt="株式会社 業務の改善" class="h-10 w-auto">
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="services.html" class="text-sm text-ink-light hover:text-ocean-700 transition-colors">サービス</a>
+      <a href="index.html#process" class="text-sm text-ink-light hover:text-ocean-700 transition-colors">進め方</a>
+      <a href="index.html#why" class="text-sm text-ink-light hover:text-ocean-700 transition-colors">想い</a>
+      <a href="index.html#news" class="text-sm text-ink-light hover:text-ocean-700 transition-colors">活動記録</a>
+      <a href="about.html" class="text-sm text-ink-light hover:text-ocean-700 transition-colors">代表について</a>
+      <a href="index.html#contact" class="text-sm bg-ocean-700 hover:bg-ocean-800 text-white px-6 py-2.5 rounded-full font-medium transition-colors shadow-sm">
+        相談してみる
+      </a>
+    </nav>
+
+    <button id="mobile-toggle" class="md:hidden p-2 text-ink-muted hover:text-ocean-700 transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden md:hidden border-t border-gray-100 bg-white">
+    <div class="max-w-5xl mx-auto px-6 py-5 flex flex-col gap-5">
+      <a href="services.html" class="text-sm text-ink-light">サービス</a>
+      <a href="index.html#process" class="text-sm text-ink-light">進め方</a>
+      <a href="index.html#why" class="text-sm text-ink-light">想い</a>
+      <a href="index.html#news" class="text-sm text-ink-light">活動記録</a>
+      <a href="about.html" class="text-sm text-ink-light">代表について</a>
+      <a href="index.html#contact" class="text-sm bg-ocean-700 text-white py-3 px-6 rounded-full text-center font-medium">相談してみる</a>
+    </div>
+  </div>
+</header>
+
+
+
+<!-- ─────────────────────────────────────────────
+     HERO / 導入（なぜやるのかを最初に）
+───────────────────────────────────────────── -->
+<section class="lp-hero pt-36 pb-20 px-6">
+  <div class="max-w-3xl mx-auto"><div class="max-w-xl">
+    <div class="reveal">
+      <p class="label">新しいサービスの募集</p>
+      <h1 class="serif text-3xl md:text-4xl font-semibold text-gray-900 leading-snug mb-10">
+        ITや経営で困っている方、<br>
+        私のサービスを<span class="text-ocean-700">一緒に考えて</span>もらえませんか？
+      </h1>
+      <div class="text-ink-light leading-relaxed space-y-6">
+        <p>はじめまして。株式会社 業務の改善の山田建太郎です。</p>
+        <p>
+          私は「日本を明るく元気にする」ことを目指して仕事をしています。<br>
+          現場で頑張っている人が、本来の力を発揮できる状態を作りたい。<br>
+          そのための仕組みを、ITでつくるのが私の仕事です。
+        </p>
+        <p>
+          いま、その延長で、新しいサービスを作ろうとしています。<br>
+          ITや経営、新規事業のことで困っている方の力になるようなサービスです。<br>
+          なぜ、わざわざこんな形で募集しているのか。<br>
+          使う人の声から作らないと、本当に役に立つものにならないからです。
+        </p>
+        <p>
+          ただ、作る側が一人で考えたサービスは、だいたい的外れになります。<br>
+          なので、最初から一緒に考えてくれる方を探しています。<br>
+          探しているのは、開発の協力者ではありません。<br>
+          ITや経営の課題を抱えている、中小企業の経営者や個人事業主の方。<br>
+          つまり、このサービスのお客様になるはずの、当事者の方です。<br>
+          完成したものを売り込むのではなく、設計の段階から参加してもらう形です。
+        </p>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     こんな方を探しています
+───────────────────────────────────────────── -->
+<section class="bg-ocean-50 py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal">
+      <p class="label">対象</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-8">こんな方を探しています</h2>
+      <p class="text-ink-light leading-relaxed mb-8">
+        中小企業の経営者や個人事業主の方で、たとえばこんな課題を抱えている方です。
+      </p>
+      <ul class="space-y-4 text-ink-light leading-relaxed mb-10">
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> ITのことで困っているけれど、何から手をつければいいか分からない</li>
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> 経営や事業のことで、整理しきれていない課題がある</li>
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> 新しい事業を始めたいけれど、進め方に迷っている</li>
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> 「こういう支援があったらいいのに」という思いがある</li>
+      </ul>
+      <div class="text-ink-light leading-relaxed space-y-6">
+        <p>
+          業種は問いません。<br>
+          課題がきれいに言葉になっていなくても大丈夫です。<br>
+          むしろ、言葉になっていないところから一緒に始めるのが、この取り組みです。<br>
+          お客様としての視点、つまり「自分が困っている」という当事者の声を聞かせてください。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     進め方
+───────────────────────────────────────────── -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal">
+      <p class="label">進め方</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-10">進め方</h2>
+      <ol class="space-y-8 mb-12">
+        <li class="flex gap-5">
+          <span class="serif text-2xl font-semibold text-ocean-600 leading-none mt-1">1</span>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">ヒアリング</h3>
+            <p class="text-ink-light leading-relaxed">まず、お話を聞かせてください。課題を一緒に明確にします。</p>
+          </div>
+        </li>
+        <li class="flex gap-5">
+          <span class="serif text-2xl font-semibold text-ocean-600 leading-none mt-1">2</span>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">解決策を一緒に考える</h3>
+            <p class="text-ink-light leading-relaxed">どうすれば良くなるか、対話しながら考えます。</p>
+          </div>
+        </li>
+        <li class="flex gap-5">
+          <span class="serif text-2xl font-semibold text-ocean-600 leading-none mt-1">3</span>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">進め方を設計する</h3>
+            <p class="text-ink-light leading-relaxed">私が進め方を設計して、お見せします。違うと思ったら直します。</p>
+          </div>
+        </li>
+        <li class="flex gap-5">
+          <span class="serif text-2xl font-semibold text-ocean-600 leading-none mt-1">4</span>
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">値決めを一緒に考える</h3>
+            <p class="text-ink-light leading-relaxed">最後に合意できたら、このサービスの値段を一緒に考えます。</p>
+          </div>
+        </li>
+      </ol>
+      <p class="text-ink-light leading-relaxed">
+        お渡しするのは、「課題 → 解決策 → その解決で得られる希望」の3点セットです。<br>
+        課題と解決策だけでなく、それが実現した先にどんな希望があるのかまで、一緒に描きます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     参加すると、何が起きるのか
+───────────────────────────────────────────── -->
+<section class="bg-ocean-50 py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal">
+      <p class="label">参加すると</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-8">参加すると、何が起きるのか</h2>
+      <div class="text-ink-light leading-relaxed space-y-6">
+        <p>
+          まず、あなたの話を聞きます。<br>
+          頭の中で絡まっている課題を、一緒にほどいて、言葉にします。<br>
+          それだけでも、少し楽になるはずです。
+        </p>
+        <p>
+          その先に、「課題 → 解決策 → その解決で得られる希望」の3点セットをお渡しします。<br>
+          自分の課題が整理され、進む方向と、その先の希望が見える。<br>
+          その状態を、まず体験してもらうのがこの取り組みです。
+        </p>
+        <p>
+          そして、あなたの声がそのままサービスの設計に反映されます。<br>
+          完成したサービスを使うのではなく、自分の課題に合ったサービスを一緒に作る。<br>
+          その立場で参加できるのは、作っている今の段階だけです。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     条件 / 募集について
+───────────────────────────────────────────── -->
+<section class="bg-white py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal mb-16">
+      <p class="label">条件</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-8">条件</h2>
+      <ul class="space-y-4 text-ink-light leading-relaxed">
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> ここまでのやり取りで、お金は一切発生しません</li>
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> 値決めのあと、契約は無理にしなくて大丈夫です。合わなければ、それで終わりで構いません</li>
+        <li class="flex items-start gap-3"><span class="text-ocean-500 mt-px">✓</span> 最初に参加してくださった方は、金額面でもサービス面でも手厚くします</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="label">募集について</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-8">募集について</h2>
+      <div class="text-ink-light leading-relaxed space-y-6">
+        <p>
+          まずは <strong class="text-gray-900">3名</strong> の方と一緒に進めたいと思っています。<br>
+          期限は決めていませんが、3名に達したら一旦締め切ります。
+        </p>
+        <p>
+          一人ひとりと丁寧に向き合いたいので、少人数にしています。<br>
+          設計の段階から参加できるのは、作っている今だけです。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     私について
+───────────────────────────────────────────── -->
+<section class="bg-ocean-50 py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="reveal">
+      <p class="label">私について</p>
+      <h2 class="text-3xl font-semibold text-gray-900 mb-8">私について</h2>
+      <div class="text-ink-light leading-relaxed space-y-6">
+        <p>
+          中小企業の現場改善を仕事にしています。<br>
+          詳しい経歴や考え方は、<a href="about.html" class="text-ocean-700 underline underline-offset-4 hover:text-ocean-800">代表プロフィール</a>に書いています。
+        </p>
+        <p>
+          普段の考えごとは、Xでも発信しています。<br>
+          よければ覗いてみてください。→ <a href="https://x.com/kaizen_kng" target="_blank" rel="noopener" class="text-ocean-700 underline underline-offset-4 hover:text-ocean-800">https://x.com/kaizen_kng</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────────
+     CTA
+───────────────────────────────────────────── -->
+<section class="bg-ocean-900 py-24 px-6">
+  <div class="max-w-2xl mx-auto text-center">
+    <div class="reveal">
+      <h2 class="serif text-3xl md:text-4xl font-semibold text-white mb-8 leading-snug">
+        まずは、あなたの話を<br>聞かせてください。
+      </h2>
+      <p class="text-ocean-200 leading-relaxed mb-4">
+        課題がまとまっていなくても大丈夫です。まとめるのは、こちらで一緒にやります。
+      </p>
+      <p class="text-ocean-300 leading-relaxed text-sm mb-12">
+        お問い合わせフォームから声をかけていただければ、日程調整のご連絡をします。<br>
+        「相談していいのかな」くらいの気持ちで大丈夫です。
+      </p>
+      <a href="index.html#contact"
+         class="inline-flex items-center gap-2 bg-white text-ocean-800 hover:bg-ocean-50 px-10 py-4 rounded-full font-medium transition-colors shadow-sm">
+        まず、話を聞いてもらう
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────────
+     FOOTER
+───────────────────────────────────────────── -->
+<footer class="bg-gray-900 py-14 px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="flex flex-col md:flex-row justify-between gap-8 mb-10">
+      <div>
+        <div class="text-xs text-gray-500 mb-1">株式会社</div>
+        <div class="text-xl font-bold text-white mb-3">業務の改善</div>
+        <p class="text-sm text-gray-400 leading-relaxed">
+          現場が本来の価値を発揮できる仕組みを、<br>ITでつくります。
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-10">
+        <div>
+          <p class="text-xs font-medium text-gray-500 uppercase tracking-wider mb-4">サービス</p>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="it-consulting.html" class="hover:text-white transition-colors">ITなんでも相談</a></li>
+            <li><a href="support.html"       class="hover:text-white transition-colors">伴走型改善支援</a></li>
+            <li><a href="development.html"   class="hover:text-white transition-colors">本格開発支援</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-gray-500 uppercase tracking-wider mb-4">会社情報</p>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="about.html"         class="hover:text-white transition-colors">代表について</a></li>
+            <li><a href="index.html#process" class="hover:text-white transition-colors">進め方</a></li>
+            <li><a href="index.html#contact" class="hover:text-white transition-colors">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-gray-500 uppercase tracking-wider mb-4">その他</p>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="articles/resource-investment.html" class="hover:text-white transition-colors">リソース投資への応援</a></li>
+            <li><a href="privacy.html"  class="hover:text-white transition-colors">プライバシーポリシー</a></li>
+            <li><a href="tokusho.html"  class="hover:text-white transition-colors">特定商取引法に基づく表記</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="text-xs text-gray-600">© 2026 株式会社 業務の改善. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('shadow-sm', window.scrollY > 20);
+  }, { passive: true });
+
+  document.getElementById('mobile-toggle').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
