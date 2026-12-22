@@ -56,6 +56,9 @@ var CONFIG = {
   // スパム判定: 本文に必要な日本語文字数
   MIN_MESSAGE_JP: 3,
 
+  // マスキング: 受信からこの月数が過ぎた行の個人情報をマスキングする
+  MASK_AFTER_MONTHS: 6,
+
 };
 
 // =============================================================================
@@ -192,8 +195,8 @@ function saveToSheet(fields) {
   var sheet = getOrCreateSheet(ss, CONFIG.SHEET_NAME);
 
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow(['受信日時', 'お名前', '会社名', 'メールアドレス', 'お問い合わせ内容']);
-    var headerRange = sheet.getRange(1, 1, 1, 5);
+    sheet.appendRow(['受信日時', 'お名前', '会社名', 'メールアドレス', 'お問い合わせ内容', '種別']);
+    var headerRange = sheet.getRange(1, 1, 1, 6);
     headerRange.setFontWeight('bold');
     headerRange.setBackground('#deeaff');
   }
@@ -204,6 +207,7 @@ function saveToSheet(fields) {
     fields.company || '（未入力）',
     fields.email,
     fields.message,
+    '未判定',
   ]);
 }
 
@@ -337,4 +341,68 @@ function respond(obj) {
   return ContentService
     .createTextOutput(JSON.stringify(obj))
     .setMimeType(ContentService.MimeType.JSON);
+}
+
+// =============================================================================
+// 個人情報マスキング（統計用に受信日時・会社名・本文・種別を残す）
+// =============================================================================
+//
+// 月1回の時間トリガーで maskOldInquiries を実行する。
+// 初回のみ、Apps Script エディタで setupMaskingTrigger を1回実行して
+// トリガーを登録すること。
+//
+function setupMaskingTrigger() {
+  ScriptApp.getProjectTriggers().forEach(function (trigger) {
+    if (trigger.getHandlerFunction() === 'maskOldInquiries') {
+      ScriptApp.deleteTrigger(trigger);
+    }
+  });
+  ScriptApp.newTrigger('maskOldInquiries')
+    .timeBased()
+    .onMonthDay(1)
+    .atHour(3)
+    .create();
+}
+
+function maskOldInquiries() {
+  var ss = SpreadsheetApp.openById(CONFIG.SPREADSHEET_ID);
+  var sheet = ss.getSheetByName(CONFIG.SHEET_NAME);
+  if (!sheet || sheet.getLastRow() < 2) return;
+
+  // 種別列（F列）の見出しがなければ追加する
+  if (!sheet.getRange(1, 6).getValue()) {
+    sheet.getRange(1, 6).setValue('種別').setFontWeight('bold').setBackground('#deeaff');
+  }
+
+  var cutoff = new Date();
+  cutoff.setMonth(cutoff.getMonth() - CONFIG.MASK_AFTER_MONTHS);
+
+  var range = sheet.getRange(2, 1, sheet.getLastRow() - 1, 6);
+  var values = range.getValues();
+  var masked = 0;
+
+  for (var i = 0; i < values.length; i++) {
+    var receivedAt = values[i][0];
+    var name = String(values[i][1] || '');
+    var email = String(values[i][3] || '');
+    var message = String(values[i][4] || '');
+    if (!(receivedAt instanceof Date) || receivedAt >= cutoff) continue;
+    if (name === '***' && email === '***') continue;
+
+    // 本文中の個人情報を置換（会社名は統計用に残す）
+    if (name) message = message.split(name).join('***');
+    if (email) message = message.split(email).join('***');
+    message = message
+      .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '***')
+      .replace(/0\d{1,4}[- ]?\d{1,4}[- ]?\d{3,4}/g, '***');
+
+    values[i][1] = '***';
+    values[i][3] = '***';
+    values[i][4] = message;
+    if (!values[i][5]) values[i][5] = '未判定';
+    masked++;
+  }
+
+  if (masked > 0) range.setValues(values);
+  Logger.log('[INFO] maskOldInquiries: ' + masked + ' rows masked');
 }
