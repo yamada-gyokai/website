@@ -404,5 +404,15 @@ function maskOldInquiries() {
   }
 
   if (masked > 0) range.setValues(values);
+  trashOldNotificationEmails(cutoff);
   Logger.log('[INFO] maskOldInquiries: ' + masked + ' rows masked');
+}
+
+// 6か月以上前の管理者通知メールをゴミ箱へ移す（30日間は復元可能）
+function trashOldNotificationEmails(cutoff) {
+  var query = 'subject:"【お問い合わせ】" before:' +
+    Utilities.formatDate(cutoff, 'Asia/Tokyo', 'yyyy/MM/dd');
+  var threads = GmailApp.search(query, 0, 100);
+  threads.forEach(function (thread) { thread.moveToTrash(); });
+  Logger.log('[INFO] trashOldNotificationEmails: ' + threads.length + ' threads trashed');
 }
